@@ -25,19 +25,19 @@
 ###  Contest Experience 
  ( Publicly Available Reports Of My Findings Can Be Accessed  [Here](https://audits.sherlock.xyz/watson/psb01) ) 
 
-| Protocol | Platform | Findings | Language | Ecosystem | Rank | 
+| Protocol | Platform | Findings | Language | Tech Stack | Rank | 
 |-----------|-----------|----------------------|-----------|------------|------|
-| **Blockchain Infra (PoS Consensus)** | Sherlock | 1M/12L | Go | EVM | #28 |
+| **Polygon Heimdall-v2** | Sherlock | 1M/12L | Go | Cosmos SDK | #28 |
 | **Centrifuge** | Sherlock | 1M | Solidity | EVM | - |
 | **Folks Finance: Staking Contracts** | Immunefi | 1L | Solidity | EVM | - |
 | **Alignerz** | Dualguard | 3H/1M | Solidity | EVM | - |
-| **Bluefin Protocol** | HackenProof | 1H/ 1L | MOVE | SUI | #3 |
-| **Plume Network** | Immunefi | 1L | Solidity | Plume | - |
+| **Bluefin Protocol** | HackenProof | 1H/ 1L | Move | Sui Move | #3 |
+| **Plume Network** | Immunefi | 1L | Solidity | EVM | - |
 | **primev-validator-registry Protocol** | Cantina | 1H/ 1L | Solidity | EVM | #6 |
 | **Basin** | Code4rena | 1H   | Solidity | EVM | #11 |
 | **Beanstalk: The Finale** | CodeHawks | 2H/ 1M  | Solidity | EVM | #6 |
 | **RadicalxChange** | Sherlock | 1H  | Solidity | EVM | #3 |
-| **INITIA-MOVE** | Code4rena | 1L    | MOVE | SUI | - |
+| **INITIA-MOVE** | Code4rena | 1L    | Move | Sui Move | - |
 | **collar-core Protocol** | Cantina |  1L   | Solidity | EVM | - |
 | **Zap Protocol** | Sherlock | 1H    | Solidity | EVM | #12 |
 | **Teller Finance** | Sherlock | 1H/ 1M | Solidity | EVM | #33 |
