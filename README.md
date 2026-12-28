@@ -17,7 +17,7 @@
 |-----------|-----------|----------------------|-----------|------------|------------|
 | **Kaia Protocol** | 1 High/ 1 Low | Go | Blockchain/DLT | Resolved | HackenProof |
 | **Whitechain Network** | 1 High | Go | Blockchain/DLT | Resolved | HackenProof |
-| **L1 (Wasm-based)** | 1 High/ 5 Low | Rust | Blockchain/DLT | Paid | HackenProof |
+| **L1 (Wasm-based)** | 1 High/ 5 Low | Rust | Blockchain/DLT | Confirmed | HackenProof |
 
 #### Along with 18 valid duplicate findings across VeChainThor, Internet Computer Protocol, Kaia Protocol, Account Abstraction, Bluefin Dex, STON.fi DEX, Bucket Protocol etc.
 ---
