@@ -1,13 +1,14 @@
 ##  Blockchain Security Research Portfolio  
 
 ### About Me  
-- *Languages:* Solidity, Go
+- *Languages:* Go, Solidity, Rust
 - All-time #52 on the CodeHawks contest leaderboard.
+- All-time #258 on the HackenProof bug bounty leaderboard.
 - All-time #10 in CodeHawks community judging, reviewing 2,498 reports with ~87% accuracy.
-- All-time #270 on the HackenProof bug bounty leaderboard.
 
 - *Platforms Link:* [Sherlock](https://audits.sherlock.xyz/watson/psb01) /
-   [Codehawks](https://codehawks.cyfrin.io/leaderboard?page=1&s=psb01) / [HackenProof](https://hackenproof.com/hackers/psb01?tab=programs)
+[HackenProof](https://hackenproof.com/hackers/psb01?tab=programs) /
+   [Codehawks](https://codehawks.cyfrin.io/leaderboard?page=1&s=psb01)
 ---
 
 ###  Bug Bounty Experience 
@@ -16,9 +17,9 @@
 |-----------|-----------|----------------------|-----------|------------|------------|
 | **Kaia Protocol** | 1 High/ 1 Low | Go | Blockchain/DLT | Resolved | HackenProof |
 | **Whitechain Network** | 1 High | Go | Blockchain/DLT | Resolved | HackenProof |
-| **L1 (Wasm-based)** | 4 Low | Rust | Blockchain/DLT | Paid | HackenProof |
+| **L1 (Wasm-based)** | 1 High/ 5 Low | Rust | Blockchain/DLT | Paid | HackenProof |
 
-#### Along with 16 valid duplicate findings across VeChainThor, Kaia Protocol, Account Abstraction, Bluefin Dex, STON.fi DEX, Bucket Protocol etc.
+#### Along with 18 valid duplicate findings across VeChainThor, Internet Computer Protocol, Kaia Protocol, Account Abstraction, Bluefin Dex, STON.fi DEX, Bucket Protocol etc.
 ---
 
 ###  Contest Experience 
@@ -27,6 +28,7 @@
 | Protocol | Platform | Findings | Language | Ecosystem | Rank | 
 |-----------|-----------|----------------------|-----------|------------|------|
 | **Blockchain Infra (PoS Consensus)** | Sherlock | 1M/12L | Go | EVM | #28 |
+| **Centrifuge** | Sherlock | 1M | Solidity | EVM | - |
 | **Folks Finance: Staking Contracts** | Immunefi | 1L | Solidity | EVM | - |
 | **Alignerz** | Dualguard | 3H/1M | Solidity | EVM | - |
 | **Bluefin Protocol** | HackenProof | 1H/ 1L | MOVE | SUI | #3 |
@@ -51,9 +53,9 @@
 
 | Severity | Count |
 |-----------|--------|
-| *High* | 17 (3 Solo)|
-| *Medium* | 15 |
-| *Low* | 32 (4 solo) |
+| *High* | 18 (4 Solo)|
+| *Medium* | 16 |
+| *Low* | 32 (6 solo) |
 
 ---
 
