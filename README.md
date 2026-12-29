@@ -13,11 +13,11 @@
 
 ###  Bug Bounty Experience 
 
-| Protocol | Findings | Language | Type | Status | Platform |
-|-----------|-----------|----------------------|-----------|------------|------------|
-| **Kaia Protocol** | 1 High/ 1 Low | Go | Blockchain/DLT | Resolved | HackenProof |
-| **Whitechain Network** | 1 High | Go | Blockchain/DLT | Resolved | HackenProof |
-| **L1 (Wasm-based)** | 1 High/ 5 Low | Rust | Blockchain/DLT | Confirmed | HackenProof |
+| Protocol | Findings | Language | Type | Status | Platform | Rank | 
+|-----------|-----------|----------------------|-----------|------------|------------|------------|
+| **Kaia Protocol** | 1 High/ 1 Low | Go | Blockchain/DLT | Resolved | HackenProof | #1 |
+| **Whitechain Network** | 1 High | Go | Blockchain/DLT | Resolved | HackenProof | #2 |
+| **L1 (Wasm-based)** | 1 High/ 5 Low | Rust | Blockchain/DLT | Confirmed | HackenProof | - |
 
 #### Along with 18 valid duplicate findings across VeChainThor, Internet Computer Protocol, Kaia Protocol, Account Abstraction, Bluefin Dex, STON.fi DEX, Bucket Protocol etc.
 ---
@@ -29,10 +29,11 @@
 |-----------|-----------|----------------------|-----------|------------|------|
 | **Polygon Heimdall-v2** | Sherlock | 1M/12L | Go | Cosmos SDK | #28 |
 | **Centrifuge** | Sherlock | 1M | Solidity | EVM | - |
-| **Folks Finance: Staking Contracts** | Immunefi | 1L | Solidity | EVM | - |
+| **Base Azul** | Immunefi | 1L | Rust | EVM (Base L2) | - |
+| **Folks Finance: Staking Contracts** | Immunefi | 1L | Solidity | EVM | #54 |
 | **Alignerz** | Dualguard | 3H/1M | Solidity | EVM | - |
 | **Bluefin Protocol** | HackenProof | 1H/ 1L | Move | Sui Move | #3 |
-| **Plume Network** | Immunefi | 1L | Solidity | EVM | - |
+| **Plume Network** | Immunefi | 1L | Solidity | EVM (Plume L2) | - |
 | **primev-validator-registry Protocol** | Cantina | 1H/ 1L | Solidity | EVM | #6 |
 | **Basin** | Code4rena | 1H   | Solidity | EVM | #11 |
 | **Beanstalk: The Finale** | CodeHawks | 2H/ 1M  | Solidity | EVM | #6 |
