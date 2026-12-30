@@ -1,7 +1,7 @@
 ##  Blockchain Security Research Portfolio  
 
 ### About Me  
-- *Languages:* Go, Solidity, Rust
+- *Languages:* Solidity, Go, Rust
 - All-time #52 on the CodeHawks contest leaderboard.
 - All-time #258 on the HackenProof bug bounty leaderboard.
 - All-time #10 in CodeHawks community judging, reviewing 2,498 reports with ~87% accuracy.
